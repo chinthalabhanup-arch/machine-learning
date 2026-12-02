@@ -1,0 +1,18 @@
+
+# Virtual Environment
+venv/
+.venv/
+machine/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# Environment Variables / Secrets
+.env
+
+# Jupyter Notebook Temporary Files
+.ipynb_checkpoints/
+
+# VS Code Settings (optional)
+.vscode/
